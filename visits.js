@@ -40,7 +40,7 @@ const st=document.createElement('style');st.textContent=`.cv{position:fixed;z-in
 @media(hover:hover){.cv button:hover{background:#0a0a0a;color:#fff}}
 @keyframes cvin{from{opacity:0;translate:0 8px}}@media(prefers-reduced-motion:reduce){.cv{animation:none}}@media print{.cv{display:none}}`;
 const d=document.createElement('section');d.className='cv';d.setAttribute('aria-label','Privacy');
-d.innerHTML='<p>We count what gets used here so we can make it better. No names, no adverts. <a href="/privacy/">Privacy</a></p><div><button type="button">Don\u2019t count me</button><button type="button">That\u2019s fine</button></div>';
+d.innerHTML='<p>We count what gets used here so we can make it better. No names, no adverts. <a href="/privacy/">Privacy</a></p><div><button type="button">No thanks</button><button type="button">That\u2019s fine</button></div>';
 const[no,yes]=d.querySelectorAll('button');no.onclick=()=>{stop();d.remove()};yes.onclick=()=>{ok();d.remove()};
 setTimeout(()=>{if(!get()&&document.body&&!document.querySelector('.cv')){document.head.appendChild(st);document.body.appendChild(d)}},900);
 })();
